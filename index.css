@@ -1,0 +1,40 @@
+/* Global Settings */
+:root {
+  /* Colors - RGB format for opacity support */
+  --color-cream: 253 251 247; /* #FDFBF7 */
+
+  --color-coffee-50: 245 242 239; /* #F5F2EF */
+  --color-coffee-100: 235 229 223; /* #EBE5DF */
+  --color-coffee-200: 214 203 193; /* #D6CBC1 */
+  --color-coffee-300: 189 176 164; /* #BDB0A4 */
+  --color-coffee-400: 158 140 125; /* #9E8C7D */
+  --color-coffee-500: 140 107 93; /* #8C6B5D */
+  --color-coffee-600: 111 78 64; /* #6F4E40 */
+  --color-coffee-700: 84 57 48; /* #543930 */
+  --color-coffee-800: 61 40 34; /* #3D2822 */
+  --color-coffee-900: 38 23 20; /* #261714 */
+
+  /* Fonts */
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+/* Base Styles */
+html,
+body {
+  overflow-x: hidden;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: rgb(var(--color-cream));
+  color: rgb(var(--color-coffee-900));
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
